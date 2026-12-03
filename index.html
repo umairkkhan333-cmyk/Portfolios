@@ -92,6 +92,18 @@ h1 span{background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-
 .project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
 .project-btn{padding:10px 16px;font-size:14px;border-radius:10px;}
 .project-btn.alt{background:transparent;color:var(--ink);border-color:var(--line);}
+
+/* Additional GitHub projects card */
+.github-more{margin-top:34px;padding:30px 34px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,var(--card),color-mix(in srgb,var(--accent) 9%,var(--card)));display:flex;align-items:center;justify-content:space-between;gap:28px;}
+.github-more-content{display:flex;align-items:flex-start;gap:20px;min-width:0;}
+.github-more-icon{width:58px;height:58px;flex:0 0 58px;border-radius:16px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line);color:var(--ink);}
+.github-more-icon svg{width:30px;height:30px;fill:currentColor;}
+.github-more h3{font-size:22px;margin:2px 0 8px;}
+.github-more p{margin:0;color:var(--muted);max-width:62ch;font-size:15px;}
+.github-more .github-tech{margin-top:12px;color:var(--muted);font-size:13px;font-weight:600;}
+.github-more .btn{white-space:nowrap;flex:0 0 auto;}
+@media(max-width:640px){.github-more{align-items:stretch;flex-direction:column;padding:24px}.github-more .btn{align-self:flex-start}.github-more-content{gap:14px}.github-more-icon{width:48px;height:48px;flex-basis:48px}.github-more h3{font-size:20px}}
+
 .quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
 blockquote{margin:0;padding:34px;background:var(--card);border:1px solid var(--line);border-radius:20px}
 blockquote .stars{color:#F5B93A;letter-spacing:3px;margin-bottom:14px}
@@ -249,6 +261,21 @@ section{padding:68px 0}.hero{padding:64px 0}.contact{padding:36px 26px}
 <div class="project-slider-controls" aria-label="Project navigation">
   <button class="project-prev" id="projectsPrev" type="button" aria-label="Previous projects">← <span>Previous</span></button>
   <button class="project-next" id="projectsNext" type="button"><span>View Other Projects</span> <span aria-hidden="true">→</span></button>
+</div>
+</div>
+
+<div class="github-more" aria-label="More projects on GitHub">
+  <div class="github-more-content">
+    <div class="github-more-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.51-1.29-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.97.72.78 1.16 1.78 1.16 3 0 4.3-2.62 5.24-5.11 5.52.4.35.75 1.03.75 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+    </div>
+    <div>
+      <h3>More Projects &amp; Experiments</h3>
+      <p>Want to see more of my work? Explore my GitHub profile for additional projects, coding practice, experiments and source code that reflect my continuous learning and development.</p>
+      <div class="github-tech">Explore my development work, beyond these featured projects.</div>
+    </div>
+  </div>
+  <a class="btn" href="https://github.com/umairkkhan333-cmyk" target="_blank" rel="noopener noreferrer">Explore My GitHub <span aria-hidden="true">↗</span></a>
 </div>
 </div></section>
 
